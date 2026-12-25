@@ -1,5 +1,14 @@
 # Shopify | Investment research memorandum
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Five-year cash flow proxy, revenue indexed to 100. Assumptions and sources are in the memo.
+
+[Calculation code](analysis.py)
+
+
 **Research date** December 2026 · **Financial base** FY2025 with Q3 2026 update · **Status** Educational scenario valuation.
 
 ## Investment question
