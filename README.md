@@ -33,3 +33,13 @@ Merchant services growth may lift revenue while processing costs constrain margi
 
 ## Sources
 [Shopify FY2025 results](https://www.shopify.com/news/shopify-q4-2025-financial-results) and [Q3 2026 results](https://www.shopify.com/news/shopify-q3-2026-financial-results). Company reported figures. All forecast assumptions are illustrative.
+
+## Research interpretation
+
+**Working view.** Merchant services can expand monetization, but gross profit and cash conversion matter more than GMV alone.
+
+**Evidence and calculation.** The illustrative base value index is 268.4. Holding other inputs fixed, a 14% discount rate lowers it to 219.3, while a 10% rate raises it to 344.0.
+
+**Counterargument.** A faster volume mix can increase processing costs, and the company cash-flow measure needs adjustments for a formal enterprise valuation.
+
+**Decision and monitoring.** Revisit the thesis if gross profit and cash conversion weaken together over several quarters.
